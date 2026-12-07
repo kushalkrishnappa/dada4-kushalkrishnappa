@@ -16,7 +16,7 @@ Not that I can show. Memory scored 0.54 and no memory 0.46 (+0.08), but the 95% 
 
 ### 2. One folder
 
-f03 (desk-photos): no difference, 0 of 2 in both versions. Past case p02 says that photo names starting with IMG are customers' photos with their location, and that studio photos start with HT. f03's files are IMG-2041.jpg and IMG-2042.jpg. Both memory runs read p02 but called them "studio desk photos", and one claimed that "Priya Nair confirmed" it, which no tool said. The agent matched p02's topic without applying its rule. In f01, by contrast, it used p01's fact about speakers and went from 0 to 1.
+f03 (desk-photos): no difference, 0 of 2 in both versions. Past case p02 says that photo names starting with IMG are customers' photos with their location, and that studio photos start with HT. f03's files are IMG-2041.jpg and IMG-2042.jpg. Both memory runs read p02. One called them "studio desk photos", and the other claimed that "Priya Nair confirmed" it, which no tool said. The agent matched p02's topic without applying its rule. In f01, by contrast, it used p01's fact about speakers and went from 0 to 1.
 
 ### 3. Folder f11 and human approval
 
